@@ -1,0 +1,8 @@
+python-dotenv
+requests
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+tavily-python
+rich
